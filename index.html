@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seeb Modern Cuts | Modern Barber &amp; Grooming Shop in Seeb, Muscat, Oman</title>
+  <meta name="description" content="Seeb Modern Cuts in Seeb, Muscat, Oman. Modern haircuts, clean fades, beard sculpting, hot towel grooming, and easy mobile appointment requests." />
+  <meta name="keywords" content="Seeb Modern Cuts, Barber Shop Seeb, Modern Grooming Muscat Oman, Haircut and Beard Trim Seeb, Seeb Grooming Shop" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="Seeb Modern Cuts | Seeb, Muscat, Oman" />
+  <meta property="og:description" content="Modern haircuts, crisp fades, beard grooming, and easy appointment booking in Seeb, Muscat, Oman." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_OM" />
+
+  <!-- Local SEO JSON-LD BarberShop Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "Seeb Modern Cuts",
+    "description": "Modern haircuts, clean fades, beard sculpting, hot towel grooming, and appointment booking in Seeb, Muscat, Oman.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Seeb",
+      "addressLocality": "Muscat",
+      "addressCountry": "OM"
+    },
+    "areaServed": "Seeb, Muscat, Oman",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            ivory: {
+              50: '#fdfcf8',
+              100: '#f7f3e8',
+              200: '#ebe3cf',
+            },
+            emeraldPine: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+              950: '#032e22',
+            },
+            ochre: {
+              100: '#fef3c7',
+              400: '#d99b26',
+              500: '#c48414',
+              600: '#a86b0c',
+              700: '#855107',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 3D Perspective & Depth Layering */
+    .perspective-stage {
+      perspective: 1250px;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+      will-change: transform;
+    }
+
+    .tilt-layer-mid {
+      transform: translateZ(24px);
+    }
+
+    .tilt-layer-top {
+      transform: translateZ(46px);
+    }
+
+    /* Frosted Ivory / Emerald Surface */
+    .glass-ivory {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(4, 120, 87, 0.16);
+    }
+
+    /* Ambient Emerald Forest & Warm Sand/Ochre Glow */
+    .emerald-glow {
+      background: radial-gradient(circle at 50% 50%, rgba(5, 150, 105, 0.15), rgba(253, 252, 248, 0) 70%);
+    }
+
+    .ochre-glow {
+      background: radial-gradient(circle at 50% 50%, rgba(196, 132, 20, 0.14), rgba(253, 252, 248, 0) 70%);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-ivory-50 text-emeraldPine-950 font-sans antialiased selection:bg-ochre-500 selection:text-white overflow-x-hidden">
+
+  <!-- Ambient Background Depth -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-36 -right-28 w-[540px] h-[540px] rounded-full emerald-glow"></div>
+    <div class="absolute top-1/2 -left-44 w-[480px] h-[480px] rounded-full ochre-glow"></div>
+  </div>
+
+  <!-- 1. Sticky Navigation Header -->
+  <header class="sticky top-0 z-50 border-b border-emeraldPine-900/10 bg-ivory-50/90 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3.5 gap-3">
+        <!-- Brand Name & Emblem -->
+        <a href="#" class="flex items-center gap-3 group min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emeraldPine-600 via-emeraldPine-700 to-emeraldPine-900 flex items-center justify-center shadow-md shadow-emeraldPine-800/20 shrink-0 group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-ivory-50" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243 4.243 3 3 0 004.243 4.243z" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <span class="block text-base sm:text-lg font-extrabold tracking-tight text-emeraldPine-950 truncate">
+              Seeb Modern Cuts
+            </span>
+            <span class="block text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-ochre-600 truncate">
+              Seeb • Muscat, Oman
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700 shrink-0" aria-label="Primary Navigation">
+          <a href="#packages" class="hover:text-emeraldPine-700 transition-colors">Packages</a>
+          <a href="#seeb-craft" class="hover:text-emeraldPine-700 transition-colors">Why Seeb</a>
+          <a href="#location-hours" class="hover:text-emeraldPine-700 transition-colors">Seeb &amp; Hours</a>
+          <a href="#book-chair" class="hover:text-emeraldPine-700 transition-colors">Book Inquiry</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="#book-chair" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-ochre-500 to-ochre-600 text-white font-extrabold text-xs sm:text-sm shadow-md shadow-ochre-600/20 hover:brightness-105 active:scale-[0.98] transition-all">
+            <span>Book Appointment</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation Menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl bg-ivory-100 border border-emeraldPine-900/15 text-emeraldPine-950 hover:text-emeraldPine-700 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-emeraldPine-900/10 space-y-2">
+        <a href="#packages" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-ivory-100 hover:text-emeraldPine-700">Packages</a>
+        <a href="#seeb-craft" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-ivory-100 hover:text-emeraldPine-700">Why Seeb</a>
+        <a href="#location-hours" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-ivory-100 hover:text-emeraldPine-700">Seeb &amp; Hours</a>
+        <a href="#book-chair" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-ivory-100 hover:text-emeraldPine-700">Book Inquiry</a>
+        <a href="#book-chair" class="block text-center mt-2 px-4 py-3 rounded-xl bg-gradient-to-r from-ochre-500 to-ochre-600 text-white font-extrabold text-sm">
+          Book Appointment
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <!-- 2. Hero Section with 3D-Layered Showcase Card -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Left Hero Copy -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-emeraldPine-100/90 border border-emeraldPine-700/20 text-xs sm:text-sm font-bold text-emeraldPine-800">
+              <span class="w-2 h-2 rounded-full bg-ochre-500 animate-ping"></span>
+              <span>Seeb, Muscat, Oman • Modern Barber &amp; Grooming</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-emeraldPine-950 leading-[1.07]">
+              Clean Modern Cuts, Sharp Fades &amp; Care at <span class="text-transparent bg-clip-text bg-gradient-to-r from-emeraldPine-700 via-emeraldPine-600 to-ochre-600">Seeb Modern Cuts</span> in Muscat.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
+              Serving <strong class="text-emeraldPine-950 font-semibold">Seeb, Muscat, Oman</strong>, <strong class="text-emeraldPine-950 font-semibold">Seeb Modern Cuts</strong> offers contemporary haircuts, clean fades, tailored beard shaping, hot towel care, and fast appointment requests right from your phone.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <a href="#book-chair" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-ochre-500 to-ochre-600 text-white font-extrabold text-base shadow-lg shadow-ochre-600/25 hover:brightness-105 active:scale-[0.99] transition-all">
+                <span>Book Appointment</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="#packages" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl glass-ivory text-emeraldPine-900 font-bold text-base hover:border-emeraldPine-700/40 transition-all">
+                <span>View Grooming Packages</span>
+              </a>
+            </div>
+
+            <!-- Studio Highlights -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-emeraldPine-900/10 max-w-xl">
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-emeraldPine-700">Modern</p>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Cuts &amp; Fades</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-emeraldPine-950">Fresh</p>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Clean Seeb Shop</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-ochre-600">Quick</p>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Mobile Slot Requests</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 3D-Layered Showcase Card -->
+          <div class="lg:col-span-5 perspective-stage reveal">
+            <div class="tilt-card relative rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-emeraldPine-800 via-emeraldPine-900 to-emeraldPine-950 text-white border border-emeraldPine-700/50 shadow-2xl shadow-emeraldPine-950/20">
+
+              <!-- Top Floating 3D Layer -->
+              <div class="tilt-layer-top flex items-center justify-between gap-3 mb-6">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-white/15 border border-white/20 text-emeraldPine-50 text-xs font-extrabold uppercase tracking-wider">
+                  Grooming Menu
+                </span>
+                <span class="px-3 py-1 rounded-lg bg-ochre-500 text-white text-xs font-bold">
+                  Seeb, Muscat
+                </span>
+              </div>
+
+              <!-- Mid 3D Floating Crisp Ivory Contrast Card -->
+              <div class="tilt-layer-mid rounded-2xl bg-ivory-50 text-emeraldPine-950 p-5 sm:p-6 shadow-xl border border-ivory-200">
+                <div class="flex items-start justify-between gap-4 border-b border-ivory-200 pb-4">
+                  <div>
+                    <p class="text-xs font-extrabold uppercase tracking-wider text-emeraldPine-700">Seeb Modern Cuts</p>
+                    <h2 class="text-xl font-black text-emeraldPine-950 mt-0.5">Popular Packages</h2>
+                  </div>
+                  <div class="w-12 h-12 rounded-2xl bg-emeraldPine-700 text-ivory-50 flex items-center justify-center shrink-0 shadow-sm">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121" />
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Layered Package Highlights -->
+                <div class="space-y-3 my-4">
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-ivory-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-emeraldPine-950">Modern Cut &amp; Clean Fade</p>
+                      <p class="text-xs text-slate-600">Smooth transitions, textured top &amp; neat finish</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-emeraldPine-100 text-emeraldPine-800">Hair</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-ivory-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-emeraldPine-950">Beard Sculpt &amp; Hot Towel</p>
+                      <p class="text-xs text-slate-600">Crisp beard lines, warm towel &amp; conditioning oil</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-ochre-100 text-ochre-700">Beard</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-ivory-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-emeraldPine-950">Complete Grooming Combo</p>
+                      <p class="text-xs text-slate-600">Haircut, beard trim &amp; refreshing towel finish</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-emeraldPine-900 text-ivory-50">Combo</span>
+                  </div>
+                </div>
+
+                <div class="pt-2 flex items-center justify-between text-xs font-bold text-slate-600">
+                  <span>Muscat, Oman</span>
+                  <a href="#book-chair" class="text-ochre-600 hover:text-emeraldPine-950 underline underline-offset-4">Book Slot &rarr;</a>
+                </div>
+              </div>
+
+              <!-- Base Layer Footer Strip -->
+              <div class="mt-5 flex items-center justify-between text-xs text-emeraldPine-100/80 px-1">
+                <span>Haircuts • Fades • Beard Care</span>
+                <span class="text-ochre-400 font-bold">Seeb Local</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Modern Haircut & Grooming Packages Section -->
+    <section id="packages" class="py-16 sm:py-24 border-t border-emeraldPine-900/10 bg-ivory-100/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-ochre-600">Haircut &amp; Grooming Packages</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-emeraldPine-950 mt-2">
+            Packages Tailored for Everyday Grooming
+          </h2>
+          <p class="text-slate-600 mt-3 text-base sm:text-lg">
+            Choose a fresh haircut, detailed beard care, or a complete package at <strong class="text-emeraldPine-950">Seeb Modern Cuts</strong> in Seeb, Muscat.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 perspective-stage">
+          <!-- Package 1 -->
+          <article class="tilt-card reveal rounded-3xl glass-ivory p-7 sm:p-8 shadow-lg flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emeraldPine-600 to-emeraldPine-800 text-white flex items-center justify-center shadow-md mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-emeraldPine-700">Hair &amp; Fades</span>
+              <h3 class="text-2xl font-black text-emeraldPine-950 mt-1">Modern Cut &amp; Fade</h3>
+              <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                Clean fade transitions, balanced top shaping, and crisp neckline work for a sharp look from every angle.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-700">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-emeraldPine-600"></span><span>Skin fades, tapers &amp; textured cuts</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-emeraldPine-600"></span><span>Sharp temple &amp; back-of-neck detailing</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-emeraldPine-600"></span><span>Clean styling finish for daily wear</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-emeraldPine-900/10">
+              <a href="#book-chair" class="inline-flex items-center gap-2 text-sm font-extrabold text-emeraldPine-700 hover:text-ochre-600 transition-colors">
+                <span>Book Cut &amp; Fade</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Package 2 -->
+          <article class="tilt-card reveal rounded-3xl glass-ivory p-7 sm:p-8 shadow-lg border-2 border-ochre-500/45 flex flex-col justify-between relative">
+            <div class="tilt-layer-top absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-ochre-500 to-ochre-600 text-white text-xs font-extrabold uppercase tracking-wider shadow-sm">
+              Best Value Combo
+            </div>
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-ochre-500 text-white flex items-center justify-center shadow-md mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-ochre-600">Hair + Beard + Towel</span>
+              <h3 class="text-2xl font-black text-emeraldPine-950 mt-1">Complete Grooming Pack</h3>
+              <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                A complete session combining your haircut, beard sculpting, hot towel comfort, and soothing finish in one visit.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-700">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-ochre-500"></span><span>Full haircut + beard shaping &amp; lineup</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-ochre-500"></span><span>Warm steam towel &amp; skin comfort care</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-ochre-500"></span><span>Conditioning oil for neat beard control</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-emeraldPine-900/10">
+              <a href="#book-chair" class="inline-flex items-center gap-2 text-sm font-extrabold text-ochre-600 hover:text-emeraldPine-800 transition-colors">
+                <span>Book Complete Pack</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Package 3 -->
+          <article class="tilt-card reveal rounded-3xl glass-ivory p-7 sm:p-8 shadow-lg flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emeraldPine-600 to-emeraldPine-800 text-white flex items-center justify-center shadow-md mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-emeraldPine-700">Beard &amp; Refresh</span>
+              <h3 class="text-2xl font-black text-emeraldPine-950 mt-1">Beard &amp; Towel Ritual</h3>
+              <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                Targeted beard trimming, crisp cheek and jaw lines, and warm towel care to keep your look sharp between full cuts.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-700">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-emeraldPine-600"></span><span>Beard sculpting, trim &amp; clean edges</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-emeraldPine-600"></span><span>Warm towel compress &amp; soothing finish</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-emeraldPine-600"></span><span>Quick appointment slots in Seeb</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-emeraldPine-900/10">
+              <a href="#book-chair" class="inline-flex items-center gap-2 text-sm font-extrabold text-emeraldPine-700 hover:text-ochre-600 transition-colors">
+                <span>Book Beard Ritual</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Why Seeb Clients Choose Us + Seeb / Muscat Location & Hours -->
+    <section id="seeb-craft" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl glass-ivory p-8 sm:p-12 lg:p-14 shadow-lg reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+            <div class="lg:col-span-6 space-y-5">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-emeraldPine-100 border border-emeraldPine-700/20 text-emeraldPine-800 text-xs font-extrabold uppercase tracking-wider">
+                Seeb • Muscat, Oman
+              </span>
+              <h2 class="text-3xl sm:text-4xl font-black text-emeraldPine-950 leading-tight">
+                Dependable Barbering in Seeb with Easy Mobile Booking
+              </h2>
+              <p class="text-slate-600 text-base leading-relaxed">
+                Residents and visitors across <strong class="text-emeraldPine-950">Seeb</strong> and <strong class="text-emeraldPine-950">Muscat, Oman</strong> rely on <strong class="text-emeraldPine-950">Seeb Modern Cuts</strong> for clean modern styling, friendly service, and a straightforward way to check packages and request a slot from any device.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="p-4 rounded-2xl bg-white border border-ivory-200 shadow-sm">
+                  <p class="text-emeraldPine-700 font-extrabold text-sm">Seeb Neighborhood Access</p>
+                  <p class="text-xs text-slate-600 mt-1">Convenient for daily and weekend grooming in Seeb, Muscat.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white border border-ivory-200 shadow-sm">
+                  <p class="text-ochre-600 font-extrabold text-sm">Clear Grooming Options</p>
+                  <p class="text-xs text-slate-600 mt-1">Compare cuts, beard rituals, and combos before you arrive.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white border border-ivory-200 shadow-sm">
+                  <p class="text-emeraldPine-700 font-extrabold text-sm">Clean &amp; Sanitized</p>
+                  <p class="text-xs text-slate-600 mt-1">Careful hygiene practices and tidy stations for every client.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white border border-ivory-200 shadow-sm">
+                  <p class="text-ochre-600 font-extrabold text-sm">Fast Slot Requests</p>
+                  <p class="text-xs text-slate-600 mt-1">Pick your package and preferred time in under a minute.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Seeb / Muscat Location Details & Hours Card -->
+            <div id="location-hours" class="lg:col-span-6">
+              <div class="rounded-2xl bg-emeraldPine-950 text-white p-6 sm:p-8 space-y-5 shadow-xl">
+                <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                  <div>
+                    <h3 class="text-lg font-extrabold text-white">Seeb Location &amp; Hours</h3>
+                    <p class="text-xs text-emeraldPine-100/75 mt-0.5">Seeb Modern Cuts • Seeb, Muscat, Oman</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-ochre-500 text-white text-xs font-extrabold">Seeb, OM</span>
+                </div>
+
+                <div class="space-y-3 text-sm">
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-emeraldPine-900/80 border border-white/10">
+                    <span class="font-bold text-white">Saturday – Thursday</span>
+                    <span class="font-extrabold text-emeraldPine-100">9:30 AM – 10:30 PM</span>
+                  </div>
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-emeraldPine-900/80 border border-white/10">
+                    <span class="font-bold text-white">Friday</span>
+                    <span class="font-extrabold text-emeraldPine-100">2:00 PM – 10:30 PM</span>
+                  </div>
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-emeraldPine-900/80 border border-white/10">
+                    <span class="font-bold text-white">Location</span>
+                    <span class="font-extrabold text-ochre-400">Seeb, Muscat, Oman</span>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-white/10 border border-white/15 flex items-center justify-between gap-4">
+                  <p class="text-xs sm:text-sm text-emeraldPine-50 font-medium">
+                    Want to lock in a grooming slot in Seeb?
+                  </p>
+                  <a href="#book-chair" class="shrink-0 px-4 py-2 rounded-xl bg-ochre-500 text-white font-extrabold text-xs hover:bg-ochre-600 transition-colors">
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Appointment Inquiry Form with Confirmation State -->
+    <section id="book-chair" class="py-16 sm:py-24 border-t border-emeraldPine-900/10 bg-ivory-100/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 space-y-5 reveal">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-ochre-600">Appointment Desk</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-emeraldPine-950">
+              Request Your Appointment in Seeb
+            </h2>
+            <p class="text-slate-600 text-base leading-relaxed">
+              Choose your grooming package and preferred time slot at <strong class="text-emeraldPine-950">Seeb Modern Cuts</strong> in Muscat. Fill in your details below to see instant confirmation feedback.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 reveal">
+            <div class="rounded-3xl bg-white text-emeraldPine-950 p-6 sm:p-10 shadow-xl border border-ivory-200">
+              <form id="seeb-inquiry-form" class="space-y-5" novalidate>
+                <div class="border-b border-ivory-200 pb-4">
+                  <h3 class="text-2xl font-black text-emeraldPine-950">Appointment Inquiry Form</h3>
+                  <p class="text-sm text-slate-500 mt-1">Seeb Modern Cuts • Seeb, Muscat, Oman</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="seeb-name" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                    <input type="text" id="seeb-name" name="fullName" required placeholder="e.g. Khalid Al Maamari" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-ivory-200 text-emeraldPine-950 text-sm focus:outline-none focus:ring-2 focus:ring-emeraldPine-600" />
+                  </div>
+                  <div>
+                    <label for="seeb-phone" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                    <input type="tel" id="seeb-phone" name="phoneNumber" required placeholder="e.g. +968 9777 1587" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-ivory-200 text-emeraldPine-950 text-sm focus:outline-none focus:ring-2 focus:ring-emeraldPine-600" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="seeb-package" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Grooming Package</label>
+                    <select id="seeb-package" name="packageSelection" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-ivory-200 text-emeraldPine-950 text-sm focus:outline-none focus:ring-2 focus:ring-emeraldPine-600">
+                      <option value="Modern Cut & Fade">Modern Cut &amp; Fade</option>
+                      <option value="Complete Grooming Pack">Complete Grooming Pack</option>
+                      <option value="Beard & Towel Ritual">Beard &amp; Towel Ritual</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="seeb-time" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Time Slot</label>
+                    <select id="seeb-time" name="timeSlot" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-ivory-200 text-emeraldPine-950 text-sm focus:outline-none focus:ring-2 focus:ring-emeraldPine-600">
+                      <option value="Morning (9:30 AM – 12:30 PM)">Morning (9:30 AM – 12:30 PM)</option>
+                      <option value="Afternoon (1:00 PM – 5:30 PM)">Afternoon (1:00 PM – 5:30 PM)</option>
+                      <option value="Evening (6:00 PM – 10:30 PM)">Evening (6:00 PM – 10:30 PM)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="seeb-notes" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Style Notes or Preferred Day</label>
+                  <textarea id="seeb-notes" name="notes" rows="3" placeholder="Preferred day, fade style, or beard grooming notes..." class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-ivory-200 text-emeraldPine-950 text-sm focus:outline-none focus:ring-2 focus:ring-emeraldPine-600"></textarea>
+                </div>
+
+                <p id="seeb-form-error" class="hidden text-xs font-bold text-red-700 bg-red-50 border border-red-200 px-4 py-2.5 rounded-xl">
+                  Please enter your full name and phone/WhatsApp number before submitting.
+                </p>
+
+                <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-ochre-500 to-ochre-600 hover:brightness-105 text-white font-black text-base shadow-lg shadow-ochre-600/20 transition-all">
+                  Submit Appointment Inquiry
+                </button>
+              </form>
+
+              <div id="seeb-form-confirmation" class="hidden py-8 text-center space-y-5">
+                <div class="w-16 h-16 rounded-2xl bg-emeraldPine-100 text-emeraldPine-700 flex items-center justify-center mx-auto">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div class="space-y-2">
+                  <span class="inline-block px-3.5 py-1 rounded-full bg-emeraldPine-100 text-emeraldPine-800 text-xs font-extrabold uppercase tracking-wider">
+                    Inquiry Confirmed • Seeb, Muscat
+                  </span>
+                  <h3 class="text-2xl font-black text-emeraldPine-950">Confirmed, <span id="confirmed-seeb-name">Guest</span>!</h3>
+                  <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto">
+                    Your inquiry for <strong id="confirmed-seeb-package" class="text-emeraldPine-950">Modern Cut &amp; Fade</strong> (<span id="confirmed-seeb-time" class="font-semibold text-emeraldPine-950">Morning</span>) has been recorded for <strong class="text-emeraldPine-950">Seeb Modern Cuts</strong> in Seeb, Muscat.
+                  </p>
+                </div>
+                <button id="seeb-reset-btn" type="button" class="px-6 py-3 rounded-xl bg-emeraldPine-950 text-white text-sm font-extrabold hover:bg-emeraldPine-800 transition-colors">
+                  Book Another Slot
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer with Single-Line Credit -->
+  <footer class="border-t border-emeraldPine-900/10 bg-ivory-100 pt-12 pb-8 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-emeraldPine-900/10">
+        <div>
+          <span class="text-xl font-black text-emeraldPine-950 tracking-tight">Seeb Modern Cuts</span>
+          <p class="text-sm text-slate-600 mt-1.5">
+            Seeb, Muscat, Sultanate of Oman
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-sm font-semibold text-slate-700">
+          <a href="#packages" class="hover:text-emeraldPine-700 transition-colors">Packages</a>
+          <a href="#seeb-craft" class="hover:text-emeraldPine-700 transition-colors">Why Seeb</a>
+          <a href="#location-hours" class="hover:text-emeraldPine-700 transition-colors">Seeb &amp; Hours</a>
+          <a href="#book-chair" class="hover:text-emeraldPine-700 transition-colors">Book Inquiry</a>
+        </div>
+      </div>
+
+      <!-- Bottom-Most Line Containing ONLY Designed by OneC Infinity -->
+      <div class="pt-6 text-center text-xs font-medium text-slate-500">
+        Designed by OneC Infinity
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      document.querySelectorAll('.tilt-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const rotateX = (((e.clientY - rect.top) - rect.height / 2) / (rect.height / 2)) * -5;
+          const rotateY = (((e.clientX - rect.left) - rect.width / 2) / (rect.width / 2)) * 5;
+          card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      const form = document.getElementById('seeb-inquiry-form');
+      const confirmation = document.getElementById('seeb-form-confirmation');
+      const errorMsg = document.getElementById('seeb-form-error');
+      const resetBtn = document.getElementById('seeb-reset-btn');
+
+      if (form && confirmation) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nameVal = document.getElementById('seeb-name').value.trim();
+          const phoneVal = document.getElementById('seeb-phone').value.trim();
+          const packageVal = document.getElementById('seeb-package').value;
+          const timeVal = document.getElementById('seeb-time').value;
+
+          if (!nameVal || !phoneVal) {
+            errorMsg.classList.remove('hidden');
+            return;
+          }
+          errorMsg.classList.add('hidden');
+          document.getElementById('confirmed-seeb-name').textContent = nameVal;
+          document.getElementById('confirmed-seeb-package').textContent = packageVal;
+          document.getElementById('confirmed-seeb-time').textContent = timeVal;
+
+          form.classList.add('hidden');
+          confirmation.classList.remove('hidden');
+        });
+      }
+
+      if (resetBtn && form && confirmation) {
+        resetBtn.addEventListener('click', () => {
+          form.reset();
+          confirmation.classList.add('hidden');
+          form.classList.remove('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
